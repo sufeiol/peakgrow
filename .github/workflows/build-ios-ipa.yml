@@ -1,0 +1,85 @@
+name: Build PeakGrow iOS IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PROJECT: PeakGrowWatch.xcodeproj
+  SCHEME: PeakGrow
+
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+
+      # 云端只产出 iOS IPA：剥离内嵌 Watch target，避免 watchOS 构建拖累
+      - name: Make project iOS-only
+        run: |
+          python3 - <<'PY'
+          import re
+          p = "PeakGrowWatch.xcodeproj/project.pbxproj"
+          s = open(p, encoding="utf-8").read()
+          s = re.sub(r'\s*EE0000000000000000000001 /\* Embed Watch App \*/,', '', s)
+          s = re.sub(r'\s*DP0000000000000000000001 /\* PBXTargetDependency \*/,', '', s)
+          open(p, "w", encoding="utf-8").write(s)
+          print("iOS-only project prepared")
+          PY
+
+      - name: Build unsigned app
+        run: |
+          xcodebuild clean archive \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -archivePath "$RUNNER_TEMP/PeakGrow.xcarchive" \
+            -destination "generic/platform=iOS" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            SKIP_INSTALL=NO
+
+      - name: Package unsigned IPA
+        run: |
+          APP="$RUNNER_TEMP/PeakGrow.xcarchive/Products/Applications/PeakGrow.app"
+          if [ ! -d "$APP" ]; then
+            echo "::error::archive 中找不到 $APP"
+            find "$RUNNER_TEMP/PeakGrow.xcarchive" -maxdepth 4 -type d -name '*.app'
+            exit 1
+          fi
+          rm -rf "$APP/Watch"
+          mkdir -p "$RUNNER_TEMP/payload"
+          cp -R "$APP" "$RUNNER_TEMP/payload/PeakGrow.app"
+          cd "$RUNNER_TEMP/payload"
+          zip -qry "$RUNNER_TEMP/PeakGrow-unsigned.ipa" Payload
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PeakGrow-unsigned-ipa
+          path: ${{ runner.temp }}/PeakGrow-unsigned.ipa
+          retention-days: 30
+
+      # 发布为 Release，便于直接拿到下载链接（GITHUB_TOKEN 由 Actions 自动提供）
+      - name: Publish IPA as Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v1.0.${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" \
+            --title "PeakGrow iOS IPA (unsigned)" \
+            --notes "未签名 IPA，请用爱思助手以免费 Apple ID 签名后安装。Watch 端无法用 IPA 安装。" \
+            "$RUNNER_TEMP/PeakGrow-unsigned.ipa"

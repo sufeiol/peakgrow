@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000001 /* PeakGrowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* PeakGrowApp.swift */; };
+		AA0000000000000000000002 /* IOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000002 /* IOSContentView.swift */; };
+		AA0000000000000000000003 /* PeakGrowWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000003 /* PeakGrowWatchApp.swift */; };
+		AA0000000000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004 /* ContentView.swift */; };
+		AA0000000000000000000005 /* Models.swift in Sources (iOS) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000005 /* Models.swift */; };
+		AA0000000000000000000006 /* HealthKitManager.swift in Sources (iOS) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000006 /* HealthKitManager.swift */; };
+		AA0000000000000000000007 /* HabitStore.swift in Sources (iOS) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* HabitStore.swift */; };
+		AA0000000000000000000008 /* ConnectivityManager.swift in Sources (iOS) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000008 /* ConnectivityManager.swift */; };
+		AA0000000000000000000009 /* Components.swift in Sources (iOS) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000009 /* Components.swift */; };
+		AA000000000000000000000A /* Models.swift in Sources (Watch) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000005 /* Models.swift */; };
+		AA000000000000000000000B /* HealthKitManager.swift in Sources (Watch) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000006 /* HealthKitManager.swift */; };
+		AA000000000000000000000C /* HabitStore.swift in Sources (Watch) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* HabitStore.swift */; };
+		AA000000000000000000000D /* ConnectivityManager.swift in Sources (Watch) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000008 /* ConnectivityManager.swift */; };
+		AA000000000000000000000E /* Components.swift in Sources (Watch) */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000009 /* Components.swift */; };
+		AA000000000000000000000F /* RecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000A /* RecoveryView.swift */; };
+		AA0000000000000000000010 /* GardenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000B /* GardenView.swift */; };
+		AA0000000000000000000011 /* WorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000C /* WorkoutView.swift */; };
+		AA0000000000000000000012 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000D /* TrendsView.swift */; };
+		AA0000000000000000000013 /* Assets.xcassets in Resources (iOS) */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000E /* Assets.xcassets */; };
+		AA0000000000000000000014 /* Assets.xcassets in Resources (Watch) */ = {isa = PBXBuildFile; fileRef = BB000000000000000000000E /* Assets.xcassets */; };
+		AA0000000000000000000015 /* Watch.app in Embed Watch App */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* PeakGrowWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC0000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD0000000000000000000002;
+			remoteInfo = PeakGrowWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EE0000000000000000000001 /* Embed Watch App */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA0000000000000000000015 /* Watch.app in Embed Watch App */,
+			);
+			name = "Embed Watch App";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* PeakGrowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeakGrowApp.swift; sourceTree = "<group>"; };
+		BB0000000000000000000002 /* IOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSContentView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000003 /* PeakGrowWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeakGrowWatchApp.swift; sourceTree = "<group>"; };
+		BB0000000000000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BB0000000000000000000006 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		BB0000000000000000000007 /* HabitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitStore.swift; sourceTree = "<group>"; };
+		BB0000000000000000000008 /* ConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectivityManager.swift; sourceTree = "<group>"; };
+		BB0000000000000000000009 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		BB000000000000000000000A /* RecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryView.swift; sourceTree = "<group>"; };
+		BB000000000000000000000B /* GardenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenView.swift; sourceTree = "<group>"; };
+		BB000000000000000000000C /* WorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutView.swift; sourceTree = "<group>"; };
+		BB000000000000000000000D /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		BB000000000000000000000E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB000000000000000000000F /* Info.plist (iOS) */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000010 /* PeakGrowWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeakGrowWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000011 /* PeakGrow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeakGrow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000012 /* Info.plist (Watch) */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000013 /* PeakGrow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PeakGrow.entitlements; sourceTree = "<group>"; };
+		BB0000000000000000000014 /* PeakGrowWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PeakGrowWatch.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FF0000000000000000000001 /* Frameworks (iOS) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF0000000000000000000002 /* Frameworks (Watch) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GG0000000000000000000002 /* PeakGrowWatch */,
+				GG0000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000002 /* PeakGrowWatch */ = {
+			isa = PBXGroup;
+			children = (
+				GG0000000000000000000003 /* Shared */,
+				GG0000000000000000000004 /* iOS */,
+				GG0000000000000000000005 /* Watch */,
+				BB000000000000000000000E /* Assets.xcassets */,
+			);
+			path = PeakGrowWatch;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000003 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000005 /* Models.swift */,
+				BB0000000000000000000006 /* HealthKitManager.swift */,
+				BB0000000000000000000007 /* HabitStore.swift */,
+				BB0000000000000000000008 /* ConnectivityManager.swift */,
+				BB0000000000000000000009 /* Components.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000004 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* PeakGrowApp.swift */,
+				BB0000000000000000000002 /* IOSContentView.swift */,
+				BB000000000000000000000F /* Info.plist */,
+				BB0000000000000000000013 /* PeakGrow.entitlements */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000005 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000003 /* PeakGrowWatchApp.swift */,
+				BB0000000000000000000004 /* ContentView.swift */,
+				GG0000000000000000000006 /* Views */,
+				BB0000000000000000000012 /* Info.plist */,
+				BB0000000000000000000014 /* PeakGrowWatch.entitlements */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB000000000000000000000A /* RecoveryView.swift */,
+				BB000000000000000000000B /* GardenView.swift */,
+				BB000000000000000000000C /* WorkoutView.swift */,
+				BB000000000000000000000D /* TrendsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000010 /* PeakGrowWatch.app */,
+				BB0000000000000000000011 /* PeakGrow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD0000000000000000000001 /* PeakGrow (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = LL0000000000000000000003 /* Build configuration list for PBXNativeTarget "PeakGrow" */;
+			buildPhases = (
+				SS0000000000000000000001 /* Sources */,
+				FF0000000000000000000001 /* Frameworks */,
+				RR0000000000000000000001 /* Resources */,
+				EE0000000000000000000001 /* Embed Watch App */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DP0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = PeakGrow;
+			productName = PeakGrow;
+			productReference = BB0000000000000000000011 /* PeakGrow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD0000000000000000000002 /* PeakGrowWatch (watchOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = LL0000000000000000000004 /* Build configuration list for PBXNativeTarget "PeakGrowWatch" */;
+			buildPhases = (
+				SS0000000000000000000002 /* Sources */,
+				FF0000000000000000000002 /* Frameworks */,
+				RR0000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PeakGrowWatch;
+			productName = PeakGrowWatch;
+			productReference = BB0000000000000000000010 /* PeakGrowWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CC0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					DD0000000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					DD0000000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = LL0000000000000000000001 /* Build configuration list for PBXProject "PeakGrowWatch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = GG0000000000000000000001;
+			productRefGroup = GG0000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD0000000000000000000001 /* PeakGrow */,
+				DD0000000000000000000002 /* PeakGrowWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RR0000000000000000000001 /* Resources (iOS) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000013 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		RR0000000000000000000002 /* Resources (Watch) */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000014 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SS0000000000000000000001 /* Sources (iOS) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000001 /* PeakGrowApp.swift */,
+				AA0000000000000000000002 /* IOSContentView.swift */,
+				AA0000000000000000000005 /* Models.swift */,
+				AA0000000000000000000006 /* HealthKitManager.swift */,
+				AA0000000000000000000007 /* HabitStore.swift */,
+				AA0000000000000000000008 /* ConnectivityManager.swift */,
+				AA0000000000000000000009 /* Components.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SS0000000000000000000002 /* Sources (Watch) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000003 /* PeakGrowWatchApp.swift */,
+				AA0000000000000000000004 /* ContentView.swift */,
+				AA000000000000000000000A /* Models.swift */,
+				AA000000000000000000000B /* HealthKitManager.swift */,
+				AA000000000000000000000C /* HabitStore.swift */,
+				AA000000000000000000000D /* ConnectivityManager.swift */,
+				AA000000000000000000000E /* Components.swift */,
+				AA000000000000000000000F /* RecoveryView.swift */,
+				AA0000000000000000000010 /* GardenView.swift */,
+				AA0000000000000000000011 /* WorkoutView.swift */,
+				AA0000000000000000000012 /* TrendsView.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DP0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD0000000000000000000002 /* PeakGrowWatch */;
+			targetProxy = CC0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		XC0000000000000000000001 /* Debug (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		XC0000000000000000000002 /* Release (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		XC0000000000000000000003 /* Debug (iOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PeakGrowWatch/iOS/PeakGrow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeakGrowWatch/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakgrow.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		XC0000000000000000000004 /* Release (iOS) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PeakGrowWatch/iOS/PeakGrow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeakGrowWatch/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakgrow.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		XC0000000000000000000005 /* Debug (Watch) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PeakGrowWatch/Watch/PeakGrowWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeakGrowWatch/Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakgrow.ios.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		XC0000000000000000000006 /* Release (Watch) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PeakGrowWatch/Watch/PeakGrowWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeakGrowWatch/Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peakgrow.ios.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		LL0000000000000000000001 /* Build configuration list for PBXProject "PeakGrowWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XC0000000000000000000001 /* Debug */,
+				XC0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		LL0000000000000000000003 /* Build configuration list for PBXNativeTarget "PeakGrow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XC0000000000000000000003 /* Debug */,
+				XC0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		LL0000000000000000000004 /* Build configuration list for PBXNativeTarget "PeakGrowWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				XC0000000000000000000005 /* Debug */,
+				XC0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CC0000000000000000000000 /* Project object */;
+}
